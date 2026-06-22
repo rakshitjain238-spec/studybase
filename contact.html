@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | STUDY BASE</title>
+  <meta name="description" content="Contact Study Base for support, feedback, and admin uploads.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand">STUDY BASE</a>
+        <nav class="nav-links" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="ncert-solutions.html">NCERT</a>
+          <a href="class6.html">Classes</a>
+          <a href="subject-maths.html">Subjects</a>
+          <a href="notes.html">Notes</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <div class="topbar-actions">
+          <button class="icon-btn" id="themeToggle">Dark</button>
+          <button class="menu-btn" id="menuToggle">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-light">
+        <div class="container section-head">
+          <div>
+            <span class="eyebrow">Get in touch</span>
+            <h2>Contact Study Base</h2>
+          </div>
+          <div class="breadcrumb">Home / Contact</div>
+        </div>
+
+        <div class="details-grid">
+          <section class="contact-panel">
+            <h3>Reach out</h3>
+            <p>Send us a message for content support or website help.</p>
+            <div class="field-group">
+              <label class="label" for="name">Name</label>
+              <input class="input" id="name" type="text" placeholder="Your name">
+            </div>
+            <div class="field-group">
+              <label class="label" for="email">Email</label>
+              <input class="input" id="email" type="email" placeholder="you@example.com">
+            </div>
+            <div class="field-group">
+              <label class="label" for="message">Message</label>
+              <textarea class="textarea" id="message" rows="5" placeholder="Write your question..."></textarea>
+            </div>
+            <button class="btn btn-primary" id="sendMessage">Send Message</button>
+          </section>
+          <section class="note-panel">
+            <h3>Support info</h3>
+            <p>Email: support@studybase.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Follow us: Facebook, Instagram, LinkedIn</p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-dark">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="brand footer-brand">STUDY BASE</a>
+          <p>Contact us for new PDF uploads, suggestions, or help.</p>
+        </div>
+        <div>
+          <h3>Helpful links</h3>
+          <a href="faq.html">FAQ</a>
+          <a href="terms.html">Terms</a>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <a href="mailto:support@studybase.com">support@studybase.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Study Base. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+  <script>
+    const sendMessage = document.getElementById('sendMessage');
+    if (sendMessage) {
+      sendMessage.addEventListener('click', () => {
+        alert('Thanks for reaching out! We will respond soon.');
+      });
+    }
+  </script>
+</body>
+</html>

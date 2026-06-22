@@ -1,0 +1,27 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# OS
+ehthumbs.db
+Icon?
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Uploaded PDFs or large files (optional)
+# assets/pdfs/

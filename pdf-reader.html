@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Reader | STUDY BASE</title>
+  <meta name="description" content="Embedded PDF reader with zoom, full screen and download options.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    .reader-shell { padding: 3rem 0; }
+    .reader-toolbar { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 1.5rem; }
+    .reader-toolbar button { min-width: 7rem; }
+    .pdf-box { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); min-height: 60vh; }
+    .pdf-frame { width: 100%; height: 72vh; border: none; }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand">STUDY BASE</a>
+        <nav class="nav-links" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="ncert-solutions.html">NCERT</a>
+          <a href="pdf-reader.html" class="active">PDF Reader</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="topbar-actions">
+          <button class="icon-btn" id="themeToggle">Dark</button>
+          <button class="menu-btn" id="menuToggle">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="reader-shell section-light">
+      <div class="container section-head">
+        <div>
+          <span class="eyebrow">PDF viewer</span>
+          <h2>Study Base embedded reader</h2>
+        </div>
+        <div class="breadcrumb">Home / PDF Reader</div>
+      </div>
+
+      <div class="reader-toolbar">
+        <button class="btn btn-primary" id="zoomIn">Zoom In</button>
+        <button class="btn btn-secondary" id="zoomOut">Zoom Out</button>
+        <button class="btn btn-secondary" id="fullScreen">Full Screen</button>
+        <a class="btn btn-primary" href="assets/sample.pdf" download>Download PDF</a>
+      </div>
+      <div class="pdf-box">
+        <iframe class="pdf-frame" id="pdfFrame" src="https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf"></iframe>
+      </div>
+    </main>
+
+    <footer class="footer section-dark">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="brand footer-brand">STUDY BASE</a>
+          <p>Embedded PDF viewer for chapter downloads and study guides.</p>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <a href="notes.html">Notes</a>
+          <a href="blog.html">Blog</a>
+        </div>
+        <div>
+          <h3>Help</h3>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Study Base. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+  <script>
+    const pdfFrame = document.getElementById('pdfFrame');
+    const zoomIn = document.getElementById('zoomIn');
+    const zoomOut = document.getElementById('zoomOut');
+    const fullScreen = document.getElementById('fullScreen');
+    let scale = 1;
+    zoomIn.addEventListener('click', () => {
+      scale += 0.1;
+      pdfFrame.style.transform = `scale(${scale})`;
+      pdfFrame.style.transformOrigin = 'top';
+    });
+    zoomOut.addEventListener('click', () => {
+      scale = Math.max(0.6, scale - 0.1);
+      pdfFrame.style.transform = `scale(${scale})`;
+      pdfFrame.style.transformOrigin = 'top';
+    });
+    fullScreen.addEventListener('click', () => {
+      if (pdfFrame.requestFullscreen) {
+        pdfFrame.requestFullscreen();
+      }
+    });
+  </script>
+</body>
+</html>

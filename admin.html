@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | STUDY BASE</title>
+  <meta name="description" content="Admin dashboard for uploading PDFs and managing chapter cards.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand">STUDY BASE</a>
+        <nav class="nav-links" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="ncert-solutions.html">NCERT</a>
+          <a href="admin.html" class="active">Admin</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="topbar-actions">
+          <button class="icon-btn" id="themeToggle">Dark</button>
+          <button class="menu-btn" id="menuToggle">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-light">
+        <div class="container section-head">
+          <div>
+            <span class="eyebrow">Admin dashboard</span>
+            <h2>Manage uploads and chapter cards</h2>
+          </div>
+          <div class="breadcrumb">Home / Admin</div>
+        </div>
+
+        <section class="admin-panel">
+          <h3>Upload new PDF</h3>
+          <div class="field-group">
+            <label class="label">Class</label>
+            <select class="select">
+              <option>Class 6</option>
+              <option>Class 7</option>
+              <option>Class 8</option>
+              <option>Class 9</option>
+              <option>Class 10</option>
+              <option>Class 11</option>
+              <option>Class 12</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="label">Subject</label>
+            <select class="select">
+              <option>Maths</option>
+              <option>Science</option>
+              <option>English</option>
+              <option>Hindi</option>
+              <option>SST</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="label" for="pdfFile">PDF file</label>
+            <input class="input" id="pdfFile" type="file">
+          </div>
+          <button class="btn btn-primary">Upload PDF</button>
+        </section>
+
+        <section class="admin-panel">
+          <h3>Auto-generated chapter cards</h3>
+          <p>Use the dashboard to preview and publish chapter summaries and links.</p>
+          <table class="table">
+            <thead>
+              <tr><th>Class</th><th>Subject</th><th>Chapter</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>10</td><td>Maths</td><td>Real Numbers</td><td>Published</td></tr>
+              <tr><td>9</td><td>Science</td><td>Heat</td><td>Draft</td></tr>
+              <tr><td>12</td><td>English</td><td>Poetry</td><td>Published</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer section-dark">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="brand footer-brand">STUDY BASE</a>
+          <p>Lightweight admin tools for managing study resources.</p>
+        </div>
+        <div>
+          <h3>Help</h3>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Study Base. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
